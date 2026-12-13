@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Card, CardData } from './components/Card'
+import './App.css'
 
 const initialOrder = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
 

@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import '../styles/Card.css'
 
 export interface CardData {
   isSeen: boolean
@@ -72,6 +73,7 @@ export function Card({ onClick }: CardProps) {
   return (
     <button
       type="button"
+      className="card"
       onClick={() => {
         wasSeen()
         onClick?.({ ...pokemon, isSeen: seen })
@@ -79,8 +81,7 @@ export function Card({ onClick }: CardProps) {
       onDoubleClick={Reset}
     >
       <img src={pokemon.image} alt={pokemon.name} />
-      <span>{pokemon.name}</span>
-      {seen && <span>Seen</span>}
+      <span className="card-name">{pokemon.name}</span>
     </button>
   )
 }
